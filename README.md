@@ -1,6 +1,6 @@
 <h1 align="center">
   <a href="https://github.com/Gaab-R">
-    <p>👩🏻‍💻 Gabriel Rocha</p>
+    <p>👨‍💻 Gabriel Rocha</p>
 </h1>
 
 <p align="center">
